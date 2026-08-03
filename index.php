@@ -6,7 +6,7 @@
 </head>
 <body>
 
-<h1>Employee Management System</h1>
+<h1>Employee Management System1</h1>
 
 <a href="add_employee.php">Add Employee</a>
 
